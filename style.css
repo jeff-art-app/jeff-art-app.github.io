@@ -1,0 +1,9 @@
+body{margin:0;background:#0b0f24;color:#eaf2ff;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 22px 60px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+header img{width:72px;height:72px;border-radius:16px}
+h1{font-size:28px;margin:0}
+h2{font-size:20px;margin-top:32px;color:#5cc8ff}
+a{color:#ffb347}
+.muted{color:#93a4c2;font-size:15px}
+nav a{margin-right:18px}
